@@ -8,7 +8,10 @@ export const VIDEO_DIMENSIONS={
 
 export interface IVideo{
     _id?:mongoose.Types.ObjectId
-    title:string,
+    title:{
+        type :String,
+        required:true
+    }
     description:string,
     videoUrl:string,
     thumbnailUrl:string
